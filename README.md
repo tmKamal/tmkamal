@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hey, I’m Kamal 👋
 
-<!--
-**tmKamal/tmkamal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack software engineer who enjoys building things end-to-end.
 
-Here are some ideas to get you started:
+I work mostly in the JavaScript ecosystem (React, Next.js, Node.js, NestJS), and spend a lot of time thinking about deployment, CI/CD, and production systems. I like understanding how everything connects instead of staying in one narrow lane.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of work, I build mobile apps, Chrome extensions, and small experimental tools just for fun.
+
+---
+
+## 📚 Writing
+
+I document what I build, break, and improve here:
+
+👉 https://devnotes.kamalthennakoon.com
+
+### Featured Series
+
+**Building a Complete Deployment Environment for Strapi**  
+A step-by-step breakdown of containerizing, configuring, and deploying Strapi into a production-ready environment.
+
+🔗 https://devnotes.kamalthennakoon.com/series/building-a-complete-deployment-environment-for-strapi
+
+---
+
+## 🛠 Tech I Work With
+
+- React / Next.js  
+- Node.js / NestJS  
+- Docker & CI/CD  
+- AWS  
+- Strapi  
+- Flutter  
+- Python  
+
+Still learning. Still building.
